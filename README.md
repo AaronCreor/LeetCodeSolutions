@@ -135,6 +135,7 @@ Feel free to explore, learn, or compare approaches.
 | [2390-removing-stars-from-a-string](https://github.com/AaronCreor/LeetCodeSolutions/tree/master/2390-removing-stars-from-a-string) |
 | [2942-find-words-containing-character](https://github.com/AaronCreor/LeetCodeSolutions/tree/master/2942-find-words-containing-character) |
 | [3019-number-of-changing-keys](https://github.com/AaronCreor/LeetCodeSolutions/tree/master/3019-number-of-changing-keys) |
+| [3110-score-of-a-string](https://github.com/AaronCreor/LeetCodeSolutions/tree/master/3110-score-of-a-string) |
 | [3666-minimum-operations-to-equalize-binary-string](https://github.com/AaronCreor/LeetCodeSolutions/tree/master/3666-minimum-operations-to-equalize-binary-string) |
 ## Hash Table
 |  |
