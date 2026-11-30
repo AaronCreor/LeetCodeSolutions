@@ -70,6 +70,7 @@ Feel free to explore, learn, or compare approaches.
 | [2974-minimum-number-game](https://github.com/AaronCreor/LeetCodeSolutions/tree/master/2974-minimum-number-game) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/AaronCreor/LeetCodeSolutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/AaronCreor/LeetCodeSolutions/tree/master/3232-find-if-digit-game-can-be-won) |
+| [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/AaronCreor/LeetCodeSolutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/AaronCreor/LeetCodeSolutions/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/AaronCreor/LeetCodeSolutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Binary Search
@@ -329,6 +330,7 @@ Feel free to explore, learn, or compare approaches.
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/AaronCreor/LeetCodeSolutions/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/AaronCreor/LeetCodeSolutions/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3360-stone-removal-game](https://github.com/AaronCreor/LeetCodeSolutions/tree/master/3360-stone-removal-game) |
+| [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/AaronCreor/LeetCodeSolutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3666-minimum-operations-to-equalize-binary-string](https://github.com/AaronCreor/LeetCodeSolutions/tree/master/3666-minimum-operations-to-equalize-binary-string) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/AaronCreor/LeetCodeSolutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Breadth-First Search
